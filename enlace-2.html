@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<HTML lang="es">
+<head>
+	<meta charset="UTF-8">
+	<title>Mi página - Menú Horizontal</title>
+	<style>
+		*{
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box
+		}
+
+		body {
+			font-family: verdana;
+		background-image: url("galaxia-espiral.jpg");
+		background-size: cover;
+    		background-position: center;
+		background-repeat: no-repeat;
+		background-attachment: fixed;
+
+		}
+
+		#contenedor {
+			margin: 0 auto;
+			width: 800px;
+		}
+
+		#cabecera {
+			background-color: #000;
+			padding: 10px;
+		}
+	
+		#menu {
+			background-color: #999
+			width: 100%;
+			padding: 10px;
+		}
+
+		#menu ul {
+			list-style-type:none;
+			display: flex;
+			justify-content: space-around;
+		}
+	
+		#contenido {
+			background-color: #000;
+			width: 100%;
+			min-height: 500px;
+			padding: 10px;
+			float: none;
+		}
+
+		.texto-justificado {
+    		text-align: justify;
+  		line-height: 1.6;
+   		}
+ 
+		.img-izquierda {
+      		float: left;
+      		width: 200px;
+      		height: auto;
+      		margin-right: 15px;
+      		}
+
+		.img-derecha {
+      		float: right;
+      		width: 200px;
+      		height: auto;
+      		margin-right: 15px;
+      		}
+    		
+		.clearfix::after {
+      			content: "";
+      			clear: both;
+      			display: table;
+		}
+	
+
+
+		h1 {
+		color: #c0c;
+		Font-size: 24px;
+		}
+
+		p {
+		color: #fff;
+		font-size: 16px;
+		}
+		
+		a:link, a:visited, a:hover, a:active {
+			color: #fff;
+			font-size:16
+			text-decoration: none;
+		}
+	</style>
+</head>
+</body>
+
+<div id="contenedor">
+
+	<div id="cabecera">
+
+		<p style="color: #ff0">EL ESPACIO</p>
+
+	</div>
+
+	<div id="menu">
+
+		<ul>
+			<li>
+				<a href="index.html">Inicio</a>
+			</li>
+		
+
+			<li>
+				<a href="enlace-1.html">Supercúmulo de Galaxias</a>
+			</li>
+
+
+			<li>
+				<a href="enlace-2.html">Grupo de Galaxias</a>
+			</li>
+
+
+			<li>
+				<a href="enlace-3.html">Via Lactea</a>
+			</li>
+
+			<li>
+				<a href="enlace-4.html">Sistema Solar</a>
+			</li>
+
+	
+		</ul>
+
+	</div>
+                <div id="contenido">
+	                     <div class="clearfix">
+
+<button onclick="document.getElementById('miAudio').play()">
+    Reproducir Audio
+</button>
+
+<audio id="miAudio" src="canción.mp3"></audio>
+
+
+		             <h1>Grupo de galaxias</h1>
+                             <p class="texto-justificado">
+               Las galaxias no están distribuidas al azar en el universo, sino que se agrupan debido a la fuerza de gravedad. Estas estructuras jerárquicas van 
+               desde pequeños grupos de algunas decenas de galaxias hasta gigantescas redes interconectadas que abarcan cientos de millones de años luz.</p>             
+                <br>
+
+          <h1 style="color: #884D6C;">Clasificación de las agrupaciones galácticas:</h1>
+
+                <br>
+  <p><strong style="color: #0000FF;">Grupos galacticos:</strong>Son las agrupaciones más sencillas. Contienen hasta unos 50 miembros y suelen experimentar "canibalismo galáctico",
+                      donde las galaxias más grandes absorben a las más pequeñas.
+<br>
+                      <p><strong style="color: #0000FF;">Cúmulos galácticos:</strong> Son estructuras más masivas que contienen desde cientos hasta miles de galaxias unidas por gravedad. Un ejemplo es el Cúmulo de Virgo.<p>
+<br>
+                      <p><strong style="color: #0000FF;">Supercúmulos:</strong> Son las estructuras más grandes del universo, formadas por la unión de varios grupos y cúmulos de galaxias. 
+                       Representan vastas redes de materia que se extienden a lo largo del espacio.</p>
+
+
+                <img src="agrupaciones.jpg" style="width:200; height:170px;" class="img-izquierda"›
+
+
+                   <br>
+                                     
+<h1 style="color: #0000FF;">Nuestra galaxia, la Vía Láctea, forma parte de las siguientes estructuras a gran escala:</h1>
+<p>Grupo Local: Es nuestro vecindario cósmico 
+                                más cercano. Está compuesto por aproximadamente 60 galaxias, donde dominan la Vía Láctea, Andrómeda y la Galaxia del Triángulo.</p>
+                                <p>Supercúmulo de Laniakea: Es nuestra "dirección" a gran escala. Es un supercúmulo masivo que contiene alrededor de 100,000 galaxias y se extiende
+                                por unos 520 millones de años luz.</p>
+
+                 <img src="direccion.jpg" style="width:200; height:170px;" class="img-derecha"›
+
+
+                                  <strong style="color: #442a54;">Caracteristicas:</strong>
+
+
+<p><strong style="color: #16a7a1;">Los grupos de galaxias:</strong>Son el ejemplo más pequeño de galaxias. Por lo general, no contienen más de 50 galaxias en un diámetro de 1 a 2 megaparsecs (Mpc). Su masa es de aproximadamente 10 masas solares. La propagación de las velocidades para las galaxias individuales es de aproximadamente 150km/s. Sin embargo, esta definición debe usarse sólo como una guía, ya que los sistemas de galaxias más grandes y masivos a veces se clasifican como grupos de galaxias.</p>
+
+                                <h1 style="color: #442a54;">Desde nuestro hogar inmediato hasta el universo observable:</h1>
+
+<p><strong style="color: #b4aaa1;">se puede escribir de la siguiente manera:</strong>
+Tierra: El tercer planeta desde el Sol.
+<br>
+<br>
+Sistema Solar: Nuestro sistema estelar.
+<br>
+<br>
+Nube Interestelar Local y Burbuja Local: La región de gas en la que navegamos.
+<br>
+<br>
+Brazo de Orión: Un brazo espiral secundario de nuestra galaxia.
+<br>
+<br>
+Vía Láctea: Nuestra galaxia espiral.
+<br>
+<br>
+Grupo Local: Un pequeño vecindario de unas 54 galaxias (incluida Andrómeda).
+<br>
+<br>
+Supercúmulo de Virgo: La "ciudad" galáctica que agrupa al Grupo Local.
+<br>
+<br>
+Laniakea: Un supercúmulo inmenso que contiene unos 100.000 cúmulos y galaxias.
+<br>
+<br>
+Universo Observable: Todo el espacio y la materia que podemos detectar.</p>
+
+             <img src="direccion.jpg" style="width:200; height:170px;" class="img-izquierda"›
+
+
+
+
+
+
+
+
+
+

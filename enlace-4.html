@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<HTML lang="es">
+<head>
+	<meta charset="UTF-8">
+	<title>Mi página - Menú Horizontal</title>
+	<style>
+		*{
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box
+		}
+
+		body {
+			font-family: verdana;
+		background-image: url("galaxia-espiral.jpg");
+		background-size: cover;
+    		background-position: center;
+		background-repeat: no-repeat;
+		background-attachment: fixed;
+
+		}
+
+		#contenedor {
+			margin: 0 auto;
+			width: 800px;
+		}
+
+		#cabecera {
+			background-color: #000;
+			padding: 10px;
+		}
+	
+		#menu {
+			width: 100%;
+			padding: 10px;
+		}
+
+		#menu ul {
+			list-style-type:none;
+			display: flex;
+			justify-content: space-around;
+		}
+	
+		#contenido {
+			background-color: #000;
+			width: 100%;
+			min-height: 500px;
+			padding: 10px;
+			float: none;
+		}
+
+		.texto-justificado {
+    		text-align: justify;
+  		line-height: 1.6;
+   		}
+
+		.texto-centrado {
+    		text-align: center;
+  		line-height: 1.6;
+   		}
+
+		.img-izquierda {
+      			float: left;
+      			margin-right: 15px;
+		}
+
+		.img-derecha {
+      			float: right;
+      			margin-right: 15px;
+      		}
+
+    		.clearfix::after {
+      			content: "";
+      			clear: both;
+      			display: table;
+		}
+	
+
+		h1 {
+		color: #c0c;
+		Font-size: 24px;
+		}
+
+
+		h2 {
+		color: #c0c;
+		Font-size: 20px;
+		}
+
+		h3 {
+		Font-size: 20px;
+		}
+
+		p {
+		color: #fff;
+		font-size: 16px;
+		}
+		
+		a:link, a:visited, a:hover, a:active {
+			color: #fff;
+			font-size:16
+			text-decoration: none;
+		}
+	</style>
+</head>
+</body>
+
+<div id="contenedor">
+
+	<div id="cabecera">
+
+		<p style="color: #ff0">EL ESPACIO</p>
+
+	</div>
+
+	<div id="menu">
+
+		<ul>
+			<li>
+				<a href="index.html">Inicio</a>
+			</li>
+		
+
+			<li>
+				<a href="enlace-1.html">Supercúmulo de Galaxias</a>
+			</li>
+
+
+			<li>
+				<a href="enlace-2.html">Grupo de Galaxias</a>
+			</li>
+
+
+			<li>
+				<a href="enlace-3.html">Via Lactea</a>
+			</li>
+
+			<li>
+				<a href="enlace-4.html">Sistema Solar </a>
+			</li>
+
+		</ul>
+
+	</div>
+
+	<div id="contenido">
+		<div class="clearfix">
+
+<button onclick="document.getElementById('miAudio').play()">
+    Reproducir Audio
+</button>
+
+<audio id="miAudio" src="canción.mp3"></audio>
+
+
+		<h1 class="texto-centrado">El Sistema Solar</h1>
+		<p class="texto-justificado">
+Es el conjunto de astros (planetas, lunas, asteroides y cometas) que orbitan alrededor de una estrella central, el Sol, unidos por su fuerza gravitacional. Formado hace unos 4.670 millones de años, está compuesto principalmente por ocho planetas, divididos en interiores (rocosos) y exteriores (gaseosos).
+<br>
+
+El sistema solar se encuentra en el <strong>brazo de Orión</strong>, a unos 27,000 años luz del centro galáctico, donde orbita a 828,000 km/h, completando una vuelta cada 225-250 millones de años. 
+</p>
+				
+		<img src="Solar_sys.jpg" style="width:200; height:170px;" class="img-izquierda">
+	
+			<p style="color: #c0c;"><strong>Características principales</strong>
+		
+			<li  style="color: white;"><p class="texto-justificado">
+<strong style="color: #F2CCFF;">La Vía Láctea:</strong> Es una galaxia espiral con un diámetro de entre 100,000 y 200,000 años luz. En su núcleo reside un agujero negro supermasivo llamado Sagitario A*.</ul></li></p>
+
+			<li  style="color: white;"><p class="texto-justificado">
+<strong style="color: #F2CCFF;">Ubicación del Sistema Solar:</strong> Está situado en el borde interno del brazo de Orión, una zona tranquila y poco densa, lo cual es favorable
+ para la vida.</ul></li></p>
+
+			<li  style="color: white;"><p class="texto-justificado">
+<strong style="color: #F2CCFF;">Movimiento:</strong> El Sistema Solar se desplaza alrededor del centro galáctico, completando un "año galáctico" aproximadamente cada 225-250 millones de años.</ul></li></p>	
+	
+		<h2 class="texto-centrado">Nuestro Sistema Solar</h2>
+		<p class="texto-justificado"> 
+Nuestro sistema solar es el sistema planetario que alberga a la Tierra, formado por el Sol y los objetos celestes que orbitan a su alrededor debido a la gravedad, incluyendo ocho planetas principales (Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano y Neptuno), planetas enanos, lunas, asteroides y cometas. Más allá de los planetas incluye el Cinturón de Asteroides (entre Marte y Júpiter), planetas enanos como Plutón, y el Cinturón de Kuiper.
+El sistema planetario más cercano es Alfa Centauri, a unos 4,36 años luz.
+		</p>	
+
+		<h2 class="texto-centrado">Planetas En Nuestro Sistema</h2>
+		<h3 style="color: #90D5FF;">Mercurio</h3>
+			<img src="mercurio.jpg" style="width=150px; height:130px;" class="img-derecha">
+			<p style="color: #B2FFFF;"  class="texto-justificado">
+Mercurio es el planeta más pequeño y cercano al Sol en el sistema solar, caracterizado por una superficie rocosa llena de cráteres, temperaturas extremas de -180°C a 430°C y una rotación muy lenta. Carece de atmósfera significativa, posee un enorme núcleo de hierro y un año dura solo 88 días terrestres.
+			</p>
+
+		<h3 style="color: #F5F5DC;">Venus</h3>
+			<img src="Venus.jpg" style="width=150px; height:110px;" class="img-izquierda">
+			<p class="texto-justificado" style="color: #FFF9E0;">		
+Venus es el segundo planeta desde el Sol y el más caliente del sistema solar, con temperaturas superficiales superiores a 450°C debido a una densa atmósfera de dióxido de carbono. A menudo llamado el "gemelo de la Tierra" por su tamaño similar, es un mundo rocoso, volcánico y sin lunas que rota en sentido contrario a la mayoría de los planetas.
+			</p>
+
+		<h3 style="color: #00ff00;">La Tierra</h3>
+			<img src="Tierra.jpg" style="width=150px; height:140px;" class="img-derecha">
+			<p class="texto-justificado"  style="color: #DEFFCF;">		
+La Tierra es el tercer planeta más cercano al Sol y el único conocido con vida, destacando por sus océanos de agua líquida y atmósfera respirable. Formada hace más de 4.500 millones de años, es un planeta rocoso que orbita el Sol cada 365 días y rota sobre su eje en 24 horas, creando el día y la noche. Se divide en geosfera (parte sólida), hidrosfera (agua) y atmósfera (capa de aire).
+			</p>
+
+		<h3 style="color: #FF3F34;">Marte</h3>
+			<img src="marte.jpg" style="width=150px; height:140px;" class="img-izquierda">
+			<p class="texto-justificado"  style="color: #FF7373;">		
+Marte, conocido como el <strong style="color: red;">planeta rojo</strong>, es el cuarto planeta del sistema solar, un mundo rocoso, desértico y frío con una atmósfera fina de dióxido de carbono. Con la mitad del diámetro terrestre, alberga el volcán más grande, Olympus Mons. Evidencias geológicas sugieren que tuvo agua líquida y un clima templado hace miles de millones de años, convirtiéndolo en el principal objetivo para buscar vida pasada y futura colonización.
+			</p>
+
+		<h3 style="color: #C2B280;">Jupiter</h3>
+			<img src="Jupiter.jpg" style="width=140px; height:120px;" class="img-derecha">
+			<p class="texto-justificado" style="color: #FFF9E8;">		
+Júpiter es el planeta más grande del sistema solar, un gigante gaseoso situado a 5.2 UA del Sol, superando 11 veces el ancho de la Tierra y 300 veces su masa. Se caracteriza por sus capas de amoníaco y agua, una rápida rotación de 10 horas, y más de 95 lunas, incluyendo las cuatro principales descubiertas por Galileo Galilei.
+			</p>
+
+		<h3 style="color: #FFFFFF;">Saturno</h3>
+			<img src="saturno.jpg" style="width=140px; height:120px;" class="img-izquierda">
+			<p class="texto-justificado">		
+Saturno es el sexto planeta desde el Sol y el segundo más grande del sistema solar, famoso por su espectacular sistema de anillos brillantes compuestos de hielo y roca. Es un gigante gaseoso compuesto principalmente de hidrógeno y helio, con un núcleo interno muy caliente y vientos que alcanzan los 1,800 km/h. Su atmósfera presenta bandas tenues amarillentas (cristales de amoníaco) y tormentas masivas, incluyendo un hexágono persistente en el polo norte.
+			</p>
+
+		<h3 style="color: #90d5ff;">Urano</h3>
+			<img src="urano.jpg" style="width=160px; height:160px;" class="img-derecha">
+			<p class="texto-justificado" style="color: #D4EAFF;">		
+Urano es el séptimo planeta del Sistema Solar, conocido como un "gigante helado" por su composición de agua, amoníaco y metano sobre un núcleo rocoso. Destaca por su color azul verdoso, una inclinación extrema de casi 90° que lo hace rotar "de costado", y un sistema de 27 lunas y anillos tenues. Es el tercer planeta más grande y el cuarto más masivo, con un diámetro cuatro veces mayor que la Tierra.
+			</p>
+
+		<h3 style="color: #0000FF;">Neptuno</h3>
+			<img src="neptuno.jpg" style="width=150px; height:150px;" class="img-izquierda">
+			<p class="texto-justificado" style="color: #7DC3FF;">		
+Neptuno es el octavo y último planeta del sistema solar, conocido como un gigante de hielo con un intenso color azul debido al metano en su atmósfera. Situado a unos 4.500 millones de km del Sol, es un mundo oscuro, frío (-218°C) y extremadamente ventoso, con vientos que superan los 1.900 km/h. Fue el primer planeta localizado mediante cálculos matemáticos en 1846, en lugar de por observación directa.
+			</p>
+
+
+</div>
+</body>
+</html>

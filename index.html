@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<HTML lang="es">
+<head>
+	<meta charset="UTF-8">
+	<title>Mi página - Menú Horizontal</title>
+	<style>
+	
+	        *{
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box
+		}
+
+		body {
+			font-family: verdana;
+		background-image: url("https://www.ambientum.com/wp-content/uploads/2019/11/galaxia-espiral.jpg");
+    		background-size: cover;
+                background-position: center;
+		background-repeat: no-repeat;
+		background-attachment: fixed;
+
+                }
+
+		#contenedor {
+			margin: 0 auto;
+			width: 800px;
+		}
+
+		#cabecera {
+			color: #00F;
+			background-color: #000;
+			padding: 10px;
+		}
+	
+		#menu {
+			background-color: #999
+			width: 100%;
+			padding: 10px;
+		}
+
+		#menu ul {
+			list-style-type:none;
+			display: flex;
+			justify-content: space-around;
+		}
+	
+		#contenido {
+			background-color:none;
+			width: 100%;
+			min-height: 500px;
+			padding: 10px;
+			float: none;
+						
+			 }
+
+			.texto-justificado {
+    			text-align: justify;
+  			line-height: 1.6;
+    }
+    
+
+    .img-izquierda {
+      float: left;
+      width: 200px;
+      height: auto;
+      margin-right: 15px;
+      border: 2px solid navy;
+     }
+
+     .clearfix::after {
+      content: "";
+      clear: both;
+      display: table;
+	}
+	
+	.img-derecha {
+	float: right;
+	width: 150px; 
+	height: auto;
+	margin-left: 15px;
+	}
+
+		h1 {
+		font-family: magneto;
+                color: #b5bac9;
+                text-align: center;
+		Font-size: 80px;
+		}
+
+                h3 {
+		font-family: broadway;
+                color: #272F7A;
+                text-align: center;
+		Font-size: 50px;
+		}
+
+                li {
+		font-family: Copperplate Gothic Bold;
+                color: #99AABB;
+                text-align: justify;
+		Font-size: 20px;
+		}
+
+		p {
+		color: #006994;
+		font-size: 22px;
+                font-family: broadway;
+                text-align:center;
+		padding: 10px;
+		}
+		
+                ul {
+		color: #99AABB;
+		font-size: 16px;
+                font-family: verdana
+		}
+
+		a:link, a:visited, a:hover, a:active {
+			color: #fff;
+			font-size:16
+			text-decoration: none;
+		}
+	</style>
+	
+   
+</head>
+<body>
+  
+<div id="contenedor">
+
+	<div id="cabecera">
+		
+		<p style="color: #ff0">EL ESPACIO</p>
+
+	</div>
+
+	<div id="menu">
+
+		<ul>
+			<li>
+				<a href="index.html">Inicio</a>
+			</li>
+		
+
+			<li>
+				<a href="enlace-1.html">Supercúmulo de Galaxias</a>
+			</li>
+
+
+			<li>
+				<a href="enlace-2.html">Grupo de Galaxias</a>
+			</li>
+
+
+			<li>
+				<a href="enlace-3.html">Via Lactea</a>
+			</li>
+
+			<li>
+				<a href="enlace-4.html">Sistema Solar</a>
+			</li>
+
+		</ul>
+
+	</div>
+
+	<div id="contenido">
+
+<button onclick="document.getElementById('miAudio').play()">
+    Reproducir Audio
+</button>
+
+<audio id="miAudio" src="canción.mp3"></audio>
+
+		<h1>STELLAR SPACE</h1>
+                <br>
+		<h3>Descubre la inmensidad del universo</h3>
+
+  <div style="display: flex; justify-content: center; margin: 20px 0;">
+      <video src="video del universo.mp4" widht="320" controls>
+   Tu navegador no soporta este video.
+</video>
+</div>
+
+		<br>
+		<p class="texto-justificado">Este sitio tiene como propósito brindar información sobre el espacio y los elementos que conforman el universo, promoviendo el aprendizaje e interés por la astronomía.
+		<br>
+                <br>
+		La siguiente información fue recopilada por los alumnos del grupo 602:</p>
+
+		<ul style="color: #fff" class="texto-justificado">
+		<li>Carlos Fernando Oliver Avilez</li>
+                <h4><a href="https://www.instagram.com/cailo0_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">Visita mi Instagram</a></h4>
+		<li>Alessandra Guadalupe Herrera Puc</li>
+                <h4><a href="https://www.instagram.com/zcx_max?igsh=MTVrOXlxcTFzMzlhMA==" target="_blank">Visita mi Instagram</a></h4>
+		<li>Melanie Monserrat Noh Rocha</li>
+                <h4><a href="https://www.instagram.com/melix_nox?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">Visita mi Instagram</a><h4>
+		</ul>
+<br>
+</div>
+
+</div>
+</body>
+</html>

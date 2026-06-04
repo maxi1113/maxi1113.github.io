@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<HTML lang="es">
+<head>
+	<meta charset="UTF-8">
+	<title>Mi página - Menú Horizontal</title>
+	<style>
+		*{
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box
+		}
+
+		body {
+			font-family: verdana;
+		background-image: url("galaxia-espiral.jpg");
+		background-size: cover;
+    		background-position: center;
+		background-repeat: no-repeat;
+		background-attachment: fixed;
+
+		}
+
+		#contenedor {
+			margin: 0 auto;
+			width: 800px;
+		}
+
+		#cabecera {
+			background-color: #000;
+			padding: 10px;
+		}
+	
+		#menu {
+			background-color: #999
+			width: 100%;
+			padding: 10px;
+		}
+
+		#menu ul {
+			list-style-type:none;
+			display: flex;
+			justify-content: space-around;
+		}
+	
+		#contenido {
+			background-color: #000;
+			width: 100%;
+			min-height: 500px;
+			padding: 10px;
+			float: none;
+		}
+
+		.texto-justificado {
+    		text-align: justify;
+  		line-height: 1.6;
+                
+   		}
+ 
+		.img-izquierda {
+      		float: left;
+      		width: 260px;
+      		height: auto;
+      		margin-right: 15px;
+      		}
+ 
+
+     .clearfix::after {
+      content: "";
+      clear: both;
+      display: table;
+	}
+	
+
+
+		h1 {
+		color: #c0c;
+		Font-size: 24px;
+		}
+
+		p {
+		color: #fff;
+		font-size: 16px;
+		}
+
+                .img-derecha {
+      			float: right;
+      			width: 260px;
+      			height: 200;
+      			margin-right: 20px;
+		}
+
+		ul {
+                color:#cca9dd;
+                font-size: 16px;
+                }
+
+		
+		a:link, a:visited, a:hover, a:active {
+			color: #fff;
+			font-size:16
+			text-decoration: none;
+		}
+	</style>
+</head>
+</body>
+
+<div id="contenedor">
+
+	<div id="cabecera">
+
+		<p style="color: #ff0">EL ESPACIO</p>
+
+	</div>
+
+	<div id="menu">
+
+		<ul>
+			<li>
+				<a href="index.html">Inicio</a>
+			</li>
+		
+
+			<li>
+				<a href="enlace-1.html">Supercúmulo de Galaxias</a>
+			</li>
+
+
+			<li>
+				<a href="enlace-2.html">Grupo de Galaxias</a>
+			</li>
+
+
+			<li>
+				<a href="enlace-3.html">Via Lactea</a>
+			</li>
+
+			<li>
+				<a href="enlace-4.html">Sistema Solar</a>
+			</li>
+
+		</ul>
+
+	</div>
+
+	<div id="contenido">
+
+<button onclick="document.getElementById('miAudio').play()">
+    Reproducir Audio
+</button>
+
+<audio id="miAudio" src="canción.mp3"></audio>
+
+
+<p class="texto-justificado">
+
+		<h1>Vía Láctea</h1>
+		
+<img src="vialactea.jpg" width="260"  class="img-derecha">
+<p class="texto-justificado">Nuestra galaxia se llama Vía Láctea. Es una galaxia espiral con un disco de estrellas que abarca más de 100 000 años luz. La Tierra se encuentra en uno de los brazos espirales de la galaxia, aproximadamente a medio camino del centro. Nuestro sistema solar tarda unos 240 millones de años en orbitar la Vía Láctea una sola vez.
+Desde nuestra perspectiva en la Tierra, la Vía Láctea se ve como una tenue banda de luz lechosa que se extiende por todo el cielo, de ahí su nombre.
+La Vía Láctea se encuentra en una vecindad con más de 50 galaxias, denominada Grupo Local. Sus miembros varían en tamaño, desde galaxias enanas (galaxias más pequeñas con hasta unos pocos miles de millones de estrellas) hasta Andrómeda, nuestra vecina galáctica grande más cercana.</p>
+
+
+<br>
+<h2 style= "color:#2b064b">Contiene:</h2>
+
+<ul class="texto-justificado" "color:#cca9dd"; type="square";>
+<img src="stars.jpg" style="width:200px; height:150px" class="img-derecha">
+<li><strong>Estrellas:</strong> enormes esferas de gas brillante, compuestas principalmente de hidrógeno y helio, que producen su propia luz y energía mediante procesos de fusión nuclear en su núcleo. Un dato interesante es que las estrellas parecen titilar en el cielo nocturno debido a las perturbaciones causadas por la atmósfera de la Tierra. En el espacio exterior, su brillo es totalmente constante.</li>
+<br>
+<img src="sistema planetario.jpg" style="width:200px; height:170px;"  class="img-izquierda">
+<li><strong>Sistemas planetarios:</strong> conjunto de objetos no estelares, como lo son los planetas, lunas, asteroides, cometas y polvo interestelar que orbitan alrededor de una estrella o un sistema estelar binario, unidos por la fuerza de la gravedad. Está conformado por una estrella anfitriona, planetas, satélites naturales, planetas enanos y cuerpos menores (cinturones de asteroides, cometas, meteoroides y discos de gas).</li>
+<br>
+<img src="nebulosa-planetaria.jpg" style="width:170px; height:120px;" class="img-derecha">
+<li><strong>Nebulosas:</strong> gigantescas nubes de gas y polvo acumuladas en el espacio interestelar, compuestas principalmente de hidrógeno, helio y elementos químicos pesados. Son regiones fundamentales en el cosmos porque actúan como los lugares de nacimiento de nuevas estrellas o como los restos de estrellas moribundas.</li>
+<br>
+<img src="agujero negro.jpg" style="width:200px; height:120px;"  class="img-izquierda">
+<li><strong>Agujeros negros:</strong>  es una región del espacio con una cantidad de materia tan masiva y concentrada que genera un campo gravitatorio del cual nada puede escapar, ni siquiera la luz. De acuerdo con la teoría de la relatividad general de Einstein, esta acumulación extrema de masa deforma el tejido mismo del espacio-tiempo.</li>
+<br>
+<img src="polvo cosmico.jpg" style="width:150px; height:100px;" class="img-derecha">
+<li><strong>Gas y polvo cósmico:</strong> también llamado medio interestelar, es el conjunto de materia dispersa que llena el espacio vacío entre las estrellas dentro de una galaxia. Representa la materia prima fundamental para la evolución del universo.</li>
+<br>
+<img src="materia oscura.jpg" style="width:170px; height:150px;"  class="img-izquierda">
+<li><strong>Materia oscura:</strong>  forma de materia hipotética que no emite, absorbe ni refleja luz, lo que la hace completamente invisible para los instrumentos astronómicos convencionales. A pesar de no poder verse directamente, se sabe que existe debido a los efectos gravitacionales que ejerce sobre la materia visible (como estrellas y galaxias) y representa aproximadamente el 27% de la composición del universo.</li>
+
+</ul>
+<br>
+	</div>
+
+</div>
+</body>
+</html>
